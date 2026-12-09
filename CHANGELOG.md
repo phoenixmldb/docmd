@@ -9,6 +9,12 @@ stylesheet writes against is not stable until `1.0`.
 
 ## [Unreleased]
 
+## [0.4.0] — 2026-12-09
+
+A minor bump because the engine moves to `PhoenixmlDb.Xslt` 3.3.0. A custom stylesheet passed
+with `--stylesheet` can now stop with a type error where 2.9.0 accepted a loose conversion; the
+built-in stylesheet passes the full test suite unchanged.
+
 ### Changed
 
 - **The engine is `PhoenixmlDb.Xslt` 3.3.0**, up from 2.9.0, with `PhoenixmlDb.XQuery` 3.3.0

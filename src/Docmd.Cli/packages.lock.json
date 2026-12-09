@@ -24,7 +24,7 @@
       "docmd.word": {
         "type": "Project",
         "dependencies": {
-          "Ooxml.Md.Core": "[0.3.0, )",
+          "Ooxml.Md.Core": "[0.4.0, )",
           "PhoenixmlDb.Xslt": "[3.3.0, )"
         }
       },
@@ -81,7 +81,7 @@
       "docmd.word": {
         "type": "Project",
         "dependencies": {
-          "Ooxml.Md.Core": "[0.3.0, )",
+          "Ooxml.Md.Core": "[0.4.0, )",
           "PhoenixmlDb.Xslt": "[3.3.0, )"
         }
       },
