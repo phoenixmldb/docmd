@@ -11,6 +11,12 @@ stylesheet writes against is not stable until `1.0`.
 
 ### Changed
 
+- **The engine is `PhoenixmlDb.Xslt` 3.3.0**, up from 2.9.0, with `PhoenixmlDb.XQuery` 3.3.0
+  and `PhoenixmlDb.Core` 2.8.1. docmd's own code needed no change. The engine's 3.x releases
+  type-check stylesheet values more strictly, so a custom stylesheet passed with `--stylesheet`
+  that relied on a loose conversion can now stop with a type error; the built-in stylesheet does
+  not. See the engine's release notes for the full list.
+
 - **The corpus audit measures every extension the converter accepts** -- `.docx`, `.docm`,
   `.dotx` and `.dotm`, and case no longer decides. It globbed `*.docx`, which on Linux matches
   case-sensitively, so a `.DOCX` or a `.dotx` in an audited folder was quietly left out of the
