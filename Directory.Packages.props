@@ -3,8 +3,8 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="PhoenixmlDb.Xslt" Version="2.9.0" />
-    <PackageVersion Include="YamlDotNet" Version="18.1.0" />
+    <PackageVersion Include="PhoenixmlDb.Xslt" Version="3.3.0" />
+    <PackageVersion Include="YamlDotNet" Version="18.1.1" />
   </ItemGroup>
   <ItemGroup>
     <!--
@@ -22,7 +22,7 @@
       Microsoft.Testing.Extensions.CodeCoverage. Neither is added here, because nothing in
       this repo has ever asked for a coverage number. See docs/deferred-work.md.
     -->
-    <PackageVersion Include="xunit.v3" Version="4.0.2" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <!-- Intentionally pinned. 7.x/8.x moved to the Xceed licence (paid for commercial
          use); 6.12.2 is the last MIT release, and docmd is a commercial product.
          Do not bump without a licensing decision. -->
