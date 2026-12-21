@@ -4,12 +4,12 @@
     "net10.0": {
       "PhoenixmlDb.Xslt": {
         "type": "Direct",
-        "requested": "[3.3.0, )",
-        "resolved": "3.3.0",
-        "contentHash": "zBnoIQJKSEfz0CO7LaXvJj8QlSJp32XVqXwidTpnO5hVKNWinGuTF/j7hLmz6VF+T6AB0UO6hKR4WDI9OVwgzw==",
+        "requested": "[3.4.0, )",
+        "resolved": "3.4.0",
+        "contentHash": "eafQZUhOHIv5oONM5X75KXy+ZQEaqq4/9dPKBV0icx3omIrZQBzEC5FBGAvpy8rsegYSdpEMb6cGS3nXNI0saQ==",
         "dependencies": {
-          "PhoenixmlDb.Core": "2.8.1",
-          "PhoenixmlDb.XQuery": "3.3.0"
+          "PhoenixmlDb.Core": "2.9.0",
+          "PhoenixmlDb.XQuery": "3.4.0"
         }
       },
       "Antlr4.Runtime.Standard": {
@@ -19,16 +19,16 @@
       },
       "PhoenixmlDb.Core": {
         "type": "Transitive",
-        "resolved": "2.8.1",
-        "contentHash": "9VusNH0ceqJIBmIYV0p+sLZ2GM81eZe4LpX96YjF2dtGoliIvnTly7yx/qkG8fBgVRk0ZAIGAK9K9DoQNsFhGA=="
+        "resolved": "2.9.0",
+        "contentHash": "DKtgCo6Wr5q5+TG4gv27LcSUWKF1V3uj9WFFxxsjqC1ee0FwQZMIl5i60WS/gV4KDKhkF/2E0EGRbaXhKn+Cig=="
       },
       "PhoenixmlDb.XQuery": {
         "type": "Transitive",
-        "resolved": "3.3.0",
-        "contentHash": "ZdciL6hH1NKUIzgItCKJdK1rn0YMZ164P/Ekh9jXKb7meosr41whVlSBIqjcQ5OUnSKvPH9nKpi4xwjrg95bvg==",
+        "resolved": "3.4.0",
+        "contentHash": "xAU50zjYbeVA7Rlv1CeoODgWjjjVlwERcIaphsD0Cyc6foIMLf1wqlLz9cH4H+BMLmOesLF/+rAtOV9wVYFnRQ==",
         "dependencies": {
           "Antlr4.Runtime.Standard": "4.13.1",
-          "PhoenixmlDb.Core": "2.8.1"
+          "PhoenixmlDb.Core": "2.9.0"
         }
       },
       "ooxml.md.core": {
@@ -54,12 +54,12 @@
     "net11.0": {
       "PhoenixmlDb.Xslt": {
         "type": "Direct",
-        "requested": "[3.3.0, )",
-        "resolved": "3.3.0",
-        "contentHash": "zBnoIQJKSEfz0CO7LaXvJj8QlSJp32XVqXwidTpnO5hVKNWinGuTF/j7hLmz6VF+T6AB0UO6hKR4WDI9OVwgzw==",
+        "requested": "[3.4.0, )",
+        "resolved": "3.4.0",
+        "contentHash": "eafQZUhOHIv5oONM5X75KXy+ZQEaqq4/9dPKBV0icx3omIrZQBzEC5FBGAvpy8rsegYSdpEMb6cGS3nXNI0saQ==",
         "dependencies": {
-          "PhoenixmlDb.Core": "2.8.1",
-          "PhoenixmlDb.XQuery": "3.3.0"
+          "PhoenixmlDb.Core": "2.9.0",
+          "PhoenixmlDb.XQuery": "3.4.0"
         }
       },
       "Antlr4.Runtime.Standard": {
@@ -69,16 +69,16 @@
       },
       "PhoenixmlDb.Core": {
         "type": "Transitive",
-        "resolved": "2.8.1",
-        "contentHash": "9VusNH0ceqJIBmIYV0p+sLZ2GM81eZe4LpX96YjF2dtGoliIvnTly7yx/qkG8fBgVRk0ZAIGAK9K9DoQNsFhGA=="
+        "resolved": "2.9.0",
+        "contentHash": "DKtgCo6Wr5q5+TG4gv27LcSUWKF1V3uj9WFFxxsjqC1ee0FwQZMIl5i60WS/gV4KDKhkF/2E0EGRbaXhKn+Cig=="
       },
       "PhoenixmlDb.XQuery": {
         "type": "Transitive",
-        "resolved": "3.3.0",
-        "contentHash": "ZdciL6hH1NKUIzgItCKJdK1rn0YMZ164P/Ekh9jXKb7meosr41whVlSBIqjcQ5OUnSKvPH9nKpi4xwjrg95bvg==",
+        "resolved": "3.4.0",
+        "contentHash": "xAU50zjYbeVA7Rlv1CeoODgWjjjVlwERcIaphsD0Cyc6foIMLf1wqlLz9cH4H+BMLmOesLF/+rAtOV9wVYFnRQ==",
         "dependencies": {
           "Antlr4.Runtime.Standard": "4.13.1",
-          "PhoenixmlDb.Core": "2.8.1"
+          "PhoenixmlDb.Core": "2.9.0"
         }
       },
       "ooxml.md.core": {
